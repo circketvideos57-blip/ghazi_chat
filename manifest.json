@@ -1,0 +1,12 @@
+{
+  "name": "ghazi.ai — World General Knowledge",
+  "short_name": "ghazi.ai",
+  "description": "10,000+ offline World GK MCQs across 196 countries and 12 categories in English & Urdu.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#0F766E",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ghazi-ai",
+  "version": "1.0.0",
+  "description": "ghazi.ai — Offline World General Knowledge Atlas (11,012+ MCQs, 196 countries, English & Urdu)",
+  "private": true,
+  "scripts": {
+    "prepare:www": "node -e \"const fs=require('fs'),p=require('path');fs.rmSync('www',{recursive:true,force:true});fs.mkdirSync('www',{recursive:true});['index.html','styles.css','app.js','favicon.svg','manifest.json','sw.js','data'].forEach(f=>fs.cpSync(f,p.join('www',f),{recursive:true}));\""
+  }
+}

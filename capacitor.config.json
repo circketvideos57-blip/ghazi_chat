@@ -1,0 +1,10 @@
+{
+  "appId": "ai.ghazi.worldgk",
+  "appName": "ghazi.ai",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "backgroundColor": "#F7F5F0"
+  }
+}
